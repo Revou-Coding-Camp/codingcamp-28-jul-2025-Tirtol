@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h1>Revo-U</h1>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang Kami</a></li>
+                <li><a href="#vision">Visi & Misi</a></li>
+                <li><a href="#profile">Layanan</a></li>
+                <li><a href="#contact">Hubungi Kami</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Banner -->
+    <section id="home" class="banner">
+        <h2 id="welcomeText">Selamat Datang di Revo-U</h2>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h3>Tentang Kami</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam scelerisque, massa id tempus bibendum, lacus leo tristique augue, vitae porta purus est sed arcu. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec turpis velit, aliquam et pharetra sed, aliquet at neque. Fusce at massa non turpis egestas pretium. Maecenas diam odio, cursus ac fringilla eget, rhoncus non justo. Aliquam sed nibh iaculis, porttitor neque non, maximus metus. Sed lacus diam, ullamcorper et metus ac, scelerisque viverra neque. Suspendisse laoreet semper elit sed rutrum. Suspendisse consequat, massa id porta dictum, justo lacus rutrum urna, id gravida neque dolor eget massa. Nulla eget eros id est interdum egestas. Curabitur non lorem nec lacus tincidunt pellentesque vel at est. Aenean pulvinar gravida nunc, in sagittis neque hendrerit nec.</p>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section id="vision">
+        <h3>Visi & Misi Kami</h3>
+        <p>Mauris fermentum, ante eget efficitur consectetur, ex purus tristique eros, sed tincidunt ante purus et ante. Nam placerat nisl sapien, non molestie turpis luctus et. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Curabitur a massa hendrerit, gravida mauris vel, lobortis ante. Aliquam viverra nibh in semper dictum. Pellentesque vulputate sit amet enim ut iaculis. Curabitur sit amet consectetur leo. Nam sagittis quam et magna posuere, nec finibus enim posuere. Phasellus maximus maximus lacus, quis faucibus sapien ullamcorper id. Mauris tincidunt nisi at leo imperdiet, eget rhoncus lacus auctor. Donec pellentesque libero et nunc pharetra, vel viverra lacus placerat. Nulla facilisi. Curabitur fermentum nulla quis gravida laoreet.</p>
+    </section>
+
+    <!-- Our Profile -->
+    <section id="profile">
+        <h3>Layanan Kami</h3>
+    <div class="profile-container">
+        <div class="profile-item">
+            <img src="images/7040859.jpg" alt="Software Engineering">
+            <p>Software Engineering</p>
+        </div>
+        <div class="profile-item">
+            <img src="images/5666022.jpg" alt="Digital Marketing">
+            <p>Digital Marketing</p>
+        </div>
+        <div class="profile-item">
+            <img src="images/2397134.jpg" alt="Bantuan Akademisi">
+            <p>Bantuan Akademisi</p>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact">
+        <h3>Hubungi Kami</h3>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Nama" required>
+            <input type="email" id="email" placeholder="E-Mail" required>
+            <input type="tel" id="phone" placeholder="Nomor Telepon" required>
+            <textarea id="message" placeholder="Masukkan Pesan Anda" required></textarea>
+            <button type="submit">Kirimkan</button>
+        </form>
+        <div id="output"></div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

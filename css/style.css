@@ -1,0 +1,155 @@
+/* Basic Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffeb3b; /* ✅ Warna kuning */
+}
+
+
+/* Navbar */
+header {
+    background: #333;
+    padding: 10px 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* ✅ Membuat menu sejajar dengan logo */
+}
+
+/* Logo */
+header h1 {
+    color: yellow; /* Warna kuning untuk Revo-U */
+    margin: 0;
+}
+
+/* Menu */
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: yellow; /* Warna kuning untuk menu */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease; /* Efek transisi halus */
+}
+
+/* Hover effect */
+nav ul li a:hover {
+    color: #ffcc00; /* Kuning lebih terang saat hover */
+}
+
+/* Banner */
+.banner {
+    background-color: #ffeb3b; /* ✅ Warna kuning */
+    background-image: url('../images/banner.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+
+
+
+/* Sections */
+section {
+    padding: 20px;
+}
+
+.profile-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.profile-item {
+    background: #f0f0f0;
+    padding: 20px;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    margin: 10px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+}
+
+form input,
+form textarea,
+form button {
+    margin-bottom: 10px;
+    padding: 8px;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+    .profile-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.profile-item {
+    background: #f1f1f1;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+    text-align: center;
+    overflow: hidden;  /* Agar gambar tidak keluar dari lingkaran */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+/* Efek hover agar lebih menarik */
+.profile-item:hover {
+    transform: scale(1.1);
+}
+
+/* Gambar dalam lingkaran */
+.profile-item img {
+    width: 80%;
+    height: 80%;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 5px;
+}
+
+/* Teks di bawah gambar */
+.profile-item p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
